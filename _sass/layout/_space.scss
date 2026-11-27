@@ -1,0 +1,107 @@
+/* ==========================================================================
+   SPACE BACKGROUND
+   Full-page "Earth at night" background with light text and a soft dark
+   glow behind the main content so the city lights don't clash with text.
+   The same look is used regardless of the light/dark toggle.
+   ========================================================================== */
+
+$space-bg-image   : "../../images/earth-night.jpg";
+$space-text       : #f2f4f8;
+$space-text-light : #c5ccd6;
+$space-link       : #8fd3ff;
+$space-panel      : #0b1020;
+$space-glow       : rgba(0, 0, 0, 0.58);
+
+:root,
+html[data-theme="dark"] {
+  --global-base-color                 : #9aa4b1;
+  --global-bg-color                   : #{$space-panel};
+  --global-footer-bg-color            : rgba(0, 0, 0, 0.45);
+  --global-border-color               : rgba(255, 255, 255, 0.18);
+  --global-dark-border-color          : rgba(255, 255, 255, 0.3);
+  --global-fig-caption-color          : #{$space-text-light};
+  --global-link-color                 : #{$space-link};
+  --global-link-color-hover           : #c4e8ff;
+  --global-link-color-visited         : #b7c9ff;
+  --global-masthead-link-color        : #e6ebf2;
+  --global-masthead-link-color-hover  : #ffffff;
+  --global-text-color                 : #{$space-text};
+  --global-text-color-light           : #{$space-text-light};
+  --global-thead-color                : rgba(255, 255, 255, 0.08);
+}
+
+html {
+  background-color: #000;
+}
+
+body {
+  background-color: transparent;
+}
+
+/* A fixed layer instead of background-attachment: fixed, which iOS ignores */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  background: #000 url($space-bg-image) center / cover no-repeat;
+}
+
+/* Translucent menu bar so scrolled text stays readable under it */
+.masthead {
+  background: rgba(3, 6, 14, 0.6);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+}
+
+.greedy-nav,
+.masthead__menu-item {
+  background: transparent;
+}
+
+/* Menu button and overflow dropdown on narrow screens */
+.greedy-nav button {
+  background-color: transparent;
+}
+
+.greedy-nav .hidden-links {
+  background: $space-panel;
+}
+
+/* The GitHub icon is black by default, which vanishes on dark */
+.social-icons {
+  .fa-github,
+  .fa-github-alt,
+  .fa-github-square {
+    color: $space-text;
+  }
+}
+
+/* Soft glow behind the main text column */
+.page__content,
+.archive {
+  background: $space-glow;
+  box-shadow: 0 0 80px 55px $space-glow;
+  border-radius: 30px;
+}
+
+.page__content,
+.archive,
+.author__bio {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+/* Sidebar "Follow" button on narrow screens */
+.author__urls-wrapper button {
+  background: rgba(0, 0, 0, 0.5);
+  color: $space-text;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Light/dark toggle has no effect with this background */
+#theme-toggle {
+  display: none;
+}
