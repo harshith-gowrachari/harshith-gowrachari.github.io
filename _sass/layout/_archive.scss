@@ -7,6 +7,8 @@
 
   @include breakpoint($medium) {
     @include span(12 of 12);
+    /* Content text at 90% (16.2px), as in .page__content; phones keep 16px */
+    font-size: 0.9em;
   }
 
   @include breakpoint($large) {

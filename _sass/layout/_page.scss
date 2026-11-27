@@ -50,6 +50,11 @@
 
 .page__content {
 
+  /* Content text at 90% on screens from $medium up (16.2px); phones keep 16px */
+  @include breakpoint($medium) {
+    font-size: 0.9em;
+  }
+
   h2 {
     padding-bottom: 0.5em;
     border-bottom: 1px solid var(--global-border-color);
