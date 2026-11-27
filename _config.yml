@@ -22,7 +22,7 @@ repository               : "harshith-gowrachari/harshith-gowrachari.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Harshith Gowrachari"
   pronouns         : # example: "she/her"  
   bio              : "PhD in Applied Mathematics | MSc in Aerospace Engineering | Major in Advanced Aerodynamics and Propulsion"
