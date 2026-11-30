@@ -7,15 +7,16 @@ redirect_from:
   - /about.html
 ---
 
-I am **Harshith Gowrachari**, a **Postdoctoral Researcher** at **ONERA - The French Aerospace Lab**, Toulouse, France.
+I am **Harshith Gowrachari**, a **Postdoctoral Researcher** at **ONERA – The French Aerospace Lab**, Toulouse, France.
 
-I currently work on the EU-funded [**Impact Monitor 2**](https://impactmonitor.eu/im2/) project with DLR and NLR, contributing to the **environmental impact assessment of aviation**. I perform **Large Eddy Simulations (LES)** of aircraft pollutant dispersion with **online chemistry** at the **local airport level**, using the **Meso-NH** atmospheric model. Further, I develop **reduced order** and **multi-fidelity models** that enable fast evaluation of the many scenarios required for impact assessment.
+I work on **Multi-Fidelity Methods for Aviation Environmental Impact Assessment** in the EU-funded [**Impact Monitor 2**](https://impactmonitor.eu/im2/) project, with DLR and NLR. I perform high-fidelity multiphysics, multiscale reactive-flow simulations, using Large-Eddy Simulation (LES) coupled with online chemistry in the **Meso-NH** atmospheric model. I also develop interpretable, data-driven reduced order and multi-fidelity models with explicit dynamical-system structure, contributing to impact assessment frameworks that support policymakers and industry in shaping more sustainable aviation.
 
-I am the developer and maintainer of **miiPy**, an open-source Python library for data-driven system identification, interpolatory model reduction, and operator inference.
+I am the developer and maintainer of **miiPy**, an open-source Python library for data-driven dynamical system identification, interpolatory model reduction, and operator inference.
 
 ## Research Interests
 
-- **Computational fluid dynamics:** reactive and multiphase flows, heat transfer, aerodynamics, and aeroacoustics
-- **Reduced order modelling:** projection-based, data-driven, and nonlinear methods, especially for **advection-dominated problems**
-- **Numerical methods:** finite volume, finite element, and finite difference methods for PDEs
+- **Computational Fluid Dynamics:** reactive and multiphase flows, heat transfer, aerodynamics, and aeroacoustics
+- **Reduced Order Modelling:** projection-based, data-driven, and nonlinear methods, especially for **advection-dominated problems**
+- **Scientific Machine Learning:** interpretable, data-driven models of physical dynamical systems
+- **Numerical Methods:** finite volume, finite element, and finite difference methods for PDEs
 - **Applications:** aerospace, metallurgical processes, energy, and, more recently, atmospheric physics
