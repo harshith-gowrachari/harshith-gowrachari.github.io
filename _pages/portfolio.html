@@ -1,14 +1,30 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Projects"
 permalink: /portfolio/
 author_profile: true
+hide_title: true
 ---
 
 {% include base_path %}
 
+<h1 class="tl-section">Projects</h1>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
+{% assign projects = site.portfolio | sort: "date" | reverse %}
+{% for post in projects %}
+  {% capture link %}{{ base_path }}{{ post.url }}{% endcapture %}
+  <div class="pf-card">
+    {% if post.header.teaser %}
+      <a class="pf-thumb" href="{{ link }}">
+        <img src="{{ post.header.teaser | prepend: '/images/' | prepend: base_path }}" alt="{{ post.title }}" loading="lazy">
+      </a>
+    {% endif %}
+    <div class="pf-body">
+      <p class="pf-title"><a href="{{ link }}">{{ post.title }}</a></p>
+      {% if post.info %}<p class="pf-info">{{ post.info }}</p>{% endif %}
+      {% if post.authors %}<p class="pf-info">{{ post.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+      {% if post.excerpt %}<p class="pf-text">{{ post.excerpt | markdownify | strip_html }}</p>{% endif %}
+      {% if post.pdf %}<span class="pub-links"><a href="{{ base_path }}{{ post.pdf }}">PDF</a></span>{% endif %}
+    </div>
+  </div>
 {% endfor %}
-

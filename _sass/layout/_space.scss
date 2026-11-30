@@ -105,3 +105,10 @@ body::before {
 #theme-toggle {
   display: none;
 }
+
+/* Short pages: keep the sidebar clear of the footer on wide screens */
+@media screen and (min-width: $sidebar-screen-min-width) {
+  #main {
+    min-height: 620px;
+  }
+}
