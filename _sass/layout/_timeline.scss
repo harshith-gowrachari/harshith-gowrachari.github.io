@@ -227,3 +227,72 @@ $tl-pad         : 24px;
     }
   }
 }
+
+/* ==========================================================================
+   CONFERENCES AND EVENTS (plain list, no timeline)
+   Talk/poster badge after the title:  **Title** <span class="ev-type">Talk</span>
+   Entries: <div class="ev" markdown="1"> title, place line, buttons, bullets </div>
+   Link buttons: <span class="pub-links">[PDF](url)</span>
+   ========================================================================== */
+
+.ev-type {
+  display: inline-block;
+  vertical-align: 0.12em;
+  margin-left: 0.45em;
+  padding: 0.05em 0.6em;
+  font-size: 0.66em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.5;
+  color: #0b1020;
+  background: $tl-accent;
+  border-radius: 999px;
+  text-shadow: none;
+}
+
+/* Plain list entry (no timeline), date at the end of the place line */
+.ev {
+  margin: 0 0 1.5em;
+  line-height: 1.45;
+
+  > p {
+    margin: 0;
+  }
+
+  ul {
+    margin: 0.45em 0 0;
+    padding-left: 1.1em;
+  }
+
+  li {
+    margin: 0.25em 0;
+  }
+}
+
+/* Conference links sit at the top right of the entry on wider screens */
+.ev:has(.pub-links) {
+  position: relative;
+  padding-right: 9em;
+}
+
+.ev .pub-links {
+  position: absolute;
+  top: 0.1em;
+  right: 0;
+  margin: 0;
+  justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+  .ev:has(.pub-links) {
+    padding-right: 0;
+  }
+
+  .ev .pub-links {
+    position: static;
+    display: flex;
+    margin-top: 0.4em;
+    justify-content: flex-start;
+  }
+}
