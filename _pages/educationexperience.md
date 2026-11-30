@@ -9,17 +9,34 @@ redirect_from:
 
 {% include base_path %}
 
+Education
+======
+
+**Ph.D. in Mathematical Analysis, Modelling and Applications**  
+**SISSA – International School for Advanced Studies, Trieste, Italy**  
+2022 – 2025
+
+**MSc in Aerospace Engineering, Major in Advanced Aerodynamics and Propulsion**  
+**ISAE-SUPAERO, Toulouse, France**  
+2018 – 2020
+
+**B.E. in Aeronautical Engineering**  
+**Nitte Meenakshi Institute of Technology, Bengaluru, India**  
+2014 – 2018
+
 Experience
 ======
 
 **Postdoctoral Researcher**  
-**ONERA, the French Aerospace Lab, Toulouse, France**  
+**ONERA – The French Aerospace Lab, Toulouse, France**  
 2026 – Present
 
-- Aviation impact on air pollution: multi-fidelity methods for atmospheric pollution dispersion, within the European Aviation R&I programme [Impact Monitor 2](https://impactmonitor.eu/im2/), in collaboration with DLR and NLR.
-- Perform Large Eddy Simulations (LES) of atmospheric pollution dispersion with online chemistry, using the Meso-NH meteorological model.
-- Develop reduced order (surrogate) models and multi-fidelity strategies to balance predictive accuracy and computational cost.
-- Develop and maintain miiPy, an open-source Python library for data-driven system identification, model reduction, and inference.
+- Topic: *Multi-Fidelity Methods for Aviation Environmental Impact Assessment*
+- Project: EU [Impact Monitor 2](https://impactmonitor.eu/im2/) (European Aviation Research & Innovation programme), with DLR and NLR
+- Perform high-fidelity multiphysics, multiscale reactive-flow simulations (LES with online chemistry) using the Meso-NH atmospheric model.
+- Develop interpretable, data-driven reduced order models (ROMs) with explicit dynamical-system structure to replace computationally expensive high-fidelity simulations.
+- Design multi-fidelity strategies that balance predictive accuracy and computational cost.
+- Develop and maintain miiPy, an open-source Python library for data-driven dynamical system identification, interpolatory model reduction, and inference.
 
 **Industrial PhD Researcher**  
 **mathLab, SISSA, Trieste, Italy, in collaboration with [Danieli & C. S.p.A.](https://www.danieli.com/en)**  
@@ -73,21 +90,6 @@ Oct 2017 – April 2018
 
 - Designed a 3D air restrictor for a Honda CBR 600cc engine and evaluated it with CFD simulations.
 - Performed CFD simulations of airfoils for the front and rear wings.
-
-Education
-======
-
-**Ph.D. in Mathematical Analysis, Modelling and Applications**  
-**SISSA – International School for Advanced Studies, Trieste, Italy**  
-2022 – 2025
-
-**MSc in Aerospace Engineering, Major in Advanced Aerodynamics and Propulsion**  
-**ISAE-SUPAERO, Toulouse, France**  
-2018 – 2020
-
-**B.E. in Aeronautical Engineering**  
-**Nitte Meenakshi Institute of Technology, Bengaluru, India**  
-2014 – 2018
 
 Skills
 ======
