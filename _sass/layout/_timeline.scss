@@ -1,0 +1,170 @@
+/* ==========================================================================
+   TIMELINE (Education & Experience page)
+   Each entry in the Markdown is written as:
+
+   <div class="tl-item" markdown="1">
+   <span class="tl-date">2026 – Present</span>
+   **Role or degree** <span class="tl-place">· Institution, City, Country</span>
+   *Topic (optional)*
+   <span class="tl-meta">Project, advisors, links (optional)</span>
+
+   - Bullet points (optional)
+   </div>
+
+   End the date, role, and topic lines with two spaces (Markdown line break).
+
+   Skills are written as rows of tags:
+
+   <div class="skill-row"><span class="skill-cat">Category</span><div class="skill-tags"><span class="tag">Tool</span> ...</div></div>
+   ========================================================================== */
+
+$tl-accent      : #8fd3ff;
+$tl-line        : rgba(143, 211, 255, 0.35);
+$tl-date-col    : 145px;
+$tl-gap         : 26px;
+$tl-border      : 2px;
+$tl-pad         : 24px;
+
+/* Section headings (Education, Experience, Skills) with a divider */
+.tl-section {
+  margin: 1.6em 0 0.9em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.archive > .tl-section:first-of-type {
+  margin-top: 0.2em;
+}
+
+.tl-item {
+  position: relative;
+  margin-left: $tl-date-col + $tl-gap;
+  padding: 0 0 1.6em $tl-pad;
+  border-left: $tl-border solid $tl-line;
+
+  /* Dot on the line */
+  &::before {
+    content: "";
+    position: absolute;
+    left: -8px;
+    top: 0.35em;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #0b1020;
+    border: 3px solid $tl-accent;
+    box-shadow: 0 0 10px rgba(143, 211, 255, 0.8);
+  }
+
+  > p:first-child {
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  ul {
+    margin: 0.5em 0 0;
+    padding-left: 1.1em;
+  }
+
+  li {
+    margin: 0.25em 0;
+  }
+}
+
+/* Date in a column to the left of the line */
+.tl-date {
+  position: absolute;
+  top: 0.2em;
+  left: -($tl-date-col + $tl-gap + $tl-pad);
+  width: $tl-date-col;
+  text-align: right;
+  color: $tl-accent;
+  font-weight: 600;
+  font-size: 0.82em;
+  line-height: 1.4;
+
+  + br {
+    display: none;
+  }
+}
+
+.tl-place {
+  color: var(--global-text-color-light);
+  font-size: 0.9em;
+
+  /* Institution name stands out; city and country stay grey */
+  strong {
+    color: var(--global-text-color);
+    font-weight: 600;
+  }
+}
+
+/* Project, advisors and links under the topic line */
+.tl-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.82em;
+}
+
+/* Skills as tags; category column lines up with the timeline dates,
+   tags line up with the timeline text */
+.skills {
+  margin-top: 0.4em;
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: ($tl-date-col + $tl-border - $tl-pad) 1fr;
+  column-gap: $tl-gap + 2 * $tl-pad;
+  align-items: baseline;
+  margin: 0 0 0.7em;
+}
+
+.skill-cat {
+  color: $tl-accent;
+  font-weight: 600;
+  font-size: 0.82em;
+  line-height: 1.4;
+  text-align: right;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 0.45em;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.18em 0.7em;
+  font-size: 0.82em;
+  line-height: 1.4;
+  color: var(--global-text-color);
+  background: rgba(143, 211, 255, 0.08);
+  border: 1px solid $tl-line;
+  border-radius: 999px;
+  text-shadow: none;
+}
+
+/* Narrow screens: date sits above the title, line stays on the left;
+   skill category sits above its tags */
+@media (max-width: 600px) {
+  .tl-item {
+    margin-left: 0;
+  }
+
+  .tl-date {
+    position: static;
+    display: block;
+    width: auto;
+    text-align: left;
+  }
+
+  .skill-row {
+    grid-template-columns: 1fr;
+    row-gap: 0.35em;
+  }
+
+  .skill-cat {
+    text-align: left;
+  }
+}
