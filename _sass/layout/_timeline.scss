@@ -168,3 +168,62 @@ $tl-pad         : 24px;
     text-align: left;
   }
 }
+
+/* ==========================================================================
+   PUBLICATIONS
+   <div class="pub" markdown="1">
+   **Title**
+   <span class="pub-authors">**Your Name**, Co-author</span>
+   <span class="pub-venue">*Journal*, vol. X, article (Year)</span>
+   <span class="pub-links">[Journal](doi) [arXiv](link)</span>
+   </div>
+   (end the title, authors, and venue lines with two spaces)
+   ========================================================================== */
+
+.pub {
+  margin: 0 0 1.5em;
+  line-height: 1.45;
+
+  > p {
+    margin: 0;
+  }
+}
+
+.pub-authors {
+  color: var(--global-text-color-light);
+  font-size: 0.92em;
+
+  /* Your own name stands out among the co-authors */
+  strong {
+    color: var(--global-text-color);
+    font-weight: 600;
+  }
+}
+
+.pub-venue {
+  font-size: 0.92em;
+}
+
+.pub-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.45em;
+
+  a {
+    display: inline-block;
+    padding: 0.12em 0.75em;
+    font-size: 0.78em;
+    line-height: 1.45;
+    color: $tl-accent;
+    text-decoration: none;
+    text-shadow: none;
+    background: rgba(143, 211, 255, 0.1);
+    border: 1px solid rgba(143, 211, 255, 0.45);
+    border-radius: 999px;
+
+    &:hover {
+      background: rgba(143, 211, 255, 0.25);
+    }
+  }
+}
