@@ -82,7 +82,7 @@ Advanced Training Schools and Workshops Attended
 
 <div class="ev" markdown="1">
 **Young ERCOFTAC Graduate School: Data-driven model reduction for dynamical systems**  
-<span class="pub-authors">Montestigliano, Italy · April 13–19, 2025</span> <span class="pub-links">[Project: fluid sloshing with SSMs](https://github.com/harshith-gowrachari/FluidSloshingSSM)</span>
+<span class="pub-authors">Montestigliano, Italy · April 13–19, 2025</span> <span class="pub-links">[Project: fluid sloshing with SSMs](/portfolio/fluid-sloshing-ssm/)</span>
 </div>
 
 <div class="ev" markdown="1">
