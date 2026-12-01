@@ -6,7 +6,7 @@ info: "Applied Mathematics: an Introduction to Scientific Computing · SISSA · 
 authors: "**Harshith Gowrachari**"
 header:
   teaser: portfolio/numerical-analysis.jpg
-notebook: https://nbviewer.org/github/harshith-gowrachari/numerical-analysis-2021-2022/blob/main/FinalProject_Harshith_Gowrachari.ipynb
+notebook: https://nbviewer.org/github/harshith-gowrachari/numerical-analysis-2021-2022/blob/ee45fc08d501aa683b935a7ba07af771363579c3/FinalProject_Harshith_Gowrachari.ipynb
 github: https://github.com/harshith-gowrachari/numerical-analysis-2021-2022/blob/main/FinalProject_Harshith_Gowrachari.ipynb
 share: false
 ---
@@ -19,4 +19,4 @@ The project solves the Poisson equation $$-u_{xx} = f$$ on $$(0, \pi)$$ with a 5
 
 All the linear algebra is written from scratch: LU and Cholesky factorizations with forward and backward substitution, the condition number and the inverse of the matrix from the LU factors, a conjugate gradient solver with an optional preconditioner, and power and inverse power iterations for the largest and smallest eigenvalues. The time-dependent problem $$u_t - u_{xx} = \cos(t) \sin(x)$$ is integrated with forward Euler under its stability limit and matches the exact solution, and a backward Euler scheme with Newton's method solves the nonlinear Cauchy problem $$y' = -t y^2$$.
 
-<span class="pub-links">[Notebook](https://nbviewer.org/github/harshith-gowrachari/numerical-analysis-2021-2022/blob/main/FinalProject_Harshith_Gowrachari.ipynb) [GitHub](https://github.com/harshith-gowrachari/numerical-analysis-2021-2022/blob/main/FinalProject_Harshith_Gowrachari.ipynb)</span>
+<span class="pub-links">[Notebook](https://nbviewer.org/github/harshith-gowrachari/numerical-analysis-2021-2022/blob/ee45fc08d501aa683b935a7ba07af771363579c3/FinalProject_Harshith_Gowrachari.ipynb) [GitHub](https://github.com/harshith-gowrachari/numerical-analysis-2021-2022/blob/main/FinalProject_Harshith_Gowrachari.ipynb)</span>
