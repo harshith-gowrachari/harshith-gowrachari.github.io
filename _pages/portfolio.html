@@ -24,7 +24,7 @@ hide_title: true
       {% if post.info %}<p class="pf-info">{{ post.info }}</p>{% endif %}
       {% if post.authors %}<p class="pf-info">{{ post.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
       {% if post.excerpt %}<p class="pf-text">{{ post.excerpt | markdownify | strip_html }}</p>{% endif %}
-      {% if post.pdf or post.github %}<span class="pub-links">{% if post.pdf %}<a href="{% unless post.pdf contains '://' %}{{ base_path }}{% endunless %}{{ post.pdf }}">PDF</a>{% endif %}{% if post.github %} <a href="{{ post.github }}">GitHub</a>{% endif %}</span>{% endif %}
+      {% if post.pdf or post.notebook or post.github %}<span class="pub-links">{% if post.pdf %}<a href="{% unless post.pdf contains '://' %}{{ base_path }}{% endunless %}{{ post.pdf }}">PDF</a>{% endif %}{% if post.notebook %} <a href="{{ post.notebook }}">Notebook</a>{% endif %}{% if post.github %} <a href="{{ post.github }}">GitHub</a>{% endif %}</span>{% endif %}
     </div>
   </div>
 {% endfor %}
